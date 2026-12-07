@@ -3,6 +3,7 @@
 <p align="center">
   <b>Free HUD for FiveM, full source included</b><br>
   QBox · QBCore · ESX · Standalone<br><br>
+  <a href="https://youtu.be/mFlJNGEvi84">▶ Showcase</a> ·
   <a href="https://github.com/XTREME-SCRIPTS/xtreme-hud/releases/latest">⬇ Download</a> ·
   <a href="https://discord.gg/xtremescripts">💬 Discord</a> ·
   <a href="https://xtremescripts.com">🛒 More scripts</a>
